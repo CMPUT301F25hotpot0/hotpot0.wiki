@@ -3,7 +3,7 @@
 ### Members
 | CCID     | Name                  | Github Username |
 |----------|-----------------------|-----------------|
-| ajayapra | Abhishekh Jayaprakash  Abhishekh-JP    |
+| ajayapra | Abhishekh Jayaprakash | Abhishekh-JP    |
 | akhshra  | Akhshra Purushothaman | ak-puru |
 |annebara  | Gayathri Annebarassou| annebarassougayathri |
 |hamdanra  | Hamdan Raashid|nicehamburger
