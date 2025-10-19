@@ -10,4 +10,6 @@ Welcome to the hotpot0 wiki!
 | mmohame6 | Mohamed Irfan Mohamed Niyaz| nmirfan04            |
 | sejallij | Sejal Liju                 | sejallij             |
 
+# Meetings
 
+[Meeting Minutes](https://docs.google.com/document/d/1NvumVe80Ex1VnmbVxlXWgfWudzMwZZuRlTeMb5-Y9PQ/edit?usp=sharing)
