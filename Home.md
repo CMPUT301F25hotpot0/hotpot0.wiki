@@ -1,4 +1,4 @@
-# Welcome to the hotpot0 wiki!
+Welcome to the hotpot0 wiki!
 
 # Members
 | CCID     | Name                  | Github Username |
