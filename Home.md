@@ -2,9 +2,10 @@
 
 ### Members
 | CCID     | Name                  | Github Username |
+|----------|-----------------------|-----------------|
 | ajayapra | Abhishekh Jayaprakash | Abhishekh-JP    |
 | akhshra  | Akhshra Purushothaman | ak-puru |
-|annebara| Gayathri Annebarassou| annebarassougayathri |
-|hamdanra| Hamdan Raashid|
-|mmohame6| Mohamed Irfan Mohamed Niyaz| nmirfan04|
-|sejallij| Sejal Liju| sejallij|
+|annebara  | Gayathri Annebarassou| annebarassougayathri |
+|hamdanra  | Hamdan Raashid|
+|mmohame6  | Mohamed Irfan Mohamed Niyaz| nmirfan04|
+|sejallij  | Sejal Liju| sejallij|
