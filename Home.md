@@ -1,6 +1,6 @@
 # Welcome to the hotpot0 wiki!
 
-### Members
+# Members
 | CCID     | Name                  | Github Username |
 |----------|-----------------------|-----------------|
 | ajayapra | Abhishekh Jayaprakash | Abhishekh-JP    |
