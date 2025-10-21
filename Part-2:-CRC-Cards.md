@@ -1,15 +1,5 @@
 # Models
 
-### 
-| Responsibility| Collaborator|
-|------------|----------|
-|||
-|||
-|||
-|||
-|||
-
-
 ### UserProfile
 | Responsibility| Collaborator|
 |------------|----------|
