@@ -106,6 +106,7 @@
 |Contains button to scan QR code|EventDB|
 |Has filtering and sorting event/profile functionalities|UserProfile|
 |Enables admin to browse through events, profiles, organizers|ProfileDB|
+|Contains a button that shows info about the lottery system||
 
 ### NotificationsActivity
 | Responsibility| Collab|
