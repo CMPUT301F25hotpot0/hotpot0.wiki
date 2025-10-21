@@ -103,7 +103,8 @@
 |------------|----------|
 |Enables user to browse through events|EventBlobActivity|
 |Contains button to scan QR code|EventDB|
-|Has filtering and sorting event functionalities|UserProfile|
+|Has filtering and sorting event/profile functionalities|UserProfile|
+|Enables admin to browse through events, profiles, organizers|ProfileDB|
 
 ### NotificationsActivity
 | Responsibility| Collab|
@@ -139,3 +140,42 @@
 |------------|----------|
 |Event view when user won the lottery|Event|
 |Enables user to accept/decline if they've won the event lottery|EventUserLink|
+
+### CreateEventAcitivity
+| Responsibility| Collab|
+|------------|----------|
+|Takes in details of the event from organizer|Event|
+|Organizer can preview the event and create it||
+
+### OrganizerEventActivity
+| Responsibility| Collab|
+|------------|----------|
+|Shows event page from the POV of organizer|Event|
+|Allows organizer to edit poster|UserProfile|
+|Shows number of and details of entrants in waitlist||
+|Allows organizer to sample lottery winners from waitlist||
+|After sampling, allows organizer to remove someone from sampled list||
+|After sampling, allows organizer to fill spots if anyone declines lottery||
+|Has a button that takes you to the geolocation page||
+
+### EntrantListActivity
+| Responsibility| Collab|
+|------------|----------|
+|Shows all event participants|Event|
+|Allows organizer to export participant list to a CSV file|ProfileDB|
+||UserProfile|
+
+### GeolocationActivity
+| Responsibility| Collab|
+|------------|----------|
+|Shows map of participants of the event|Event|
+||ProfileDB|
+||UserProfile|
+
+### AdminHomeActivity
+| Responsibility| Collab|
+|------------|----------|
+|Shows statistics of app users and events|ProfileDB|
+||EventDB|
+
+
