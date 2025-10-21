@@ -37,7 +37,6 @@
 | Responsibility| Collab|
 |------------|----------|
 |Scans the QR code and redirects to event page|QREventLinker|
-|||
 
 ### QRGenerator
 | Responsibility| Collab|
@@ -239,3 +238,11 @@
 | Responsibility| Collab|
 |------------|----------|
 |Links a QR code to an Event| QRDB|
+
+### EventActionHandler
+| Responsibility| Collab|
+|------------|----------|
+|Create EventUserLink and update Event userCollection and UserProfile eventCollection when join (waitlist) button is clicked| UserProfile |
+|| Event|
+|||
+|||
