@@ -1,6 +1,6 @@
 # Models
 
-###
+### 
 | Responsibility| Collab|
 |------------|----------|
 |||
@@ -159,7 +159,7 @@
 |Shows event page from the POV of organizer|Event|
 |Allows organizer to edit poster|UserProfile|
 |Shows number of and details of entrants in waitlist|EventActionHandler|
-|Allows organizer to sample lottery winners from waitlist||
+|Allows organizer to sample lottery winners from waitlist|GeolocationActivity|
 |After sampling, allows organizer to remove someone from sampled list||
 |After sampling, allows organizer to fill spots if anyone declines lottery||
 |Has a button that takes you to the geolocation page||
@@ -291,5 +291,10 @@
 ### ManageEventHandler
 | Responsibility| Collab|
 |------------|----------|
-|Deletes all EventUserLink associated with that Event |EventDB|
+|Deletes all EventUserLinks associated with that Event if deleted |EventDB|
 ||ProfileDB|
+
+### ManageImageHandler
+| Responsibility| Collab|
+|------------|----------|
+|Deletes the picture if deleted| PicturesDB|
