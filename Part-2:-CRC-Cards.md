@@ -89,7 +89,8 @@
 | Responsibility| Collab|
 |------------|----------|
 |Minimal view of the event|EventUserLink|
-|Shows user status with the event||
+|Shows user status with the event|EventActivityController|
+|Shows more event details when clicked||
 
 ### HomeActivity
 | Responsibility| Collab|
@@ -117,7 +118,7 @@
 | Responsibility| Collab|
 |------------|----------|
 |Shows the profile details of the user|UserProfile|
-|Shows current preferences of the user and ability to change preferences||
+|Shows current preferences of the user and ability to change preferences|ProfileEditActivity|
 
 ### QRActivity
 | Responsibility| Collab|
@@ -128,32 +129,35 @@
 | Responsibility| Collab|
 |------------|----------|
 |Shows the event page when user is not in the waitlist|Event|
-|Enables user to join an event||
+|Enables user to join an event| EventActionHandler|
 
 ### EventWaitListActivity
 | Responsibility| Collab|
 |------------|----------|
 |Shows event page when user in waitlist|Event|
 |Enables user to leave an event|EventUserLink|
+||EventActionHandler|
 
 ### EventSampledActivity
 | Responsibility| Collab|
 |------------|----------|
 |Event view when user won the lottery|Event|
 |Enables user to accept/decline if they've won the event lottery|EventUserLink|
+||EventActionHandler|
 
 ### CreateEventAcitivity
 | Responsibility| Collab|
 |------------|----------|
 |Takes in details of the event from organizer|Event|
-|Organizer can preview the event and create it||
+|Organizer can preview the event and create it|EventInitialActivity|
+||CreateEventHandler|
 
 ### OrganizerEventActivity
 | Responsibility| Collab|
 |------------|----------|
 |Shows event page from the POV of organizer|Event|
 |Allows organizer to edit poster|UserProfile|
-|Shows number of and details of entrants in waitlist||
+|Shows number of and details of entrants in waitlist|EventActionHandler|
 |Allows organizer to sample lottery winners from waitlist||
 |After sampling, allows organizer to remove someone from sampled list||
 |After sampling, allows organizer to fill spots if anyone declines lottery||
@@ -254,4 +258,9 @@
 |Checks status and decides which view is shown|EventInitialActivity|
 ||EventWaitListActivity|
 ||EventSampledActivity|
+
+### CreateEventHandler
+| Responsibility| Collab|
+|------------|----------|
+| Handles the creation of events| EventDB|
 
