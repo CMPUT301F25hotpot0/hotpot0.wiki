@@ -31,7 +31,6 @@
 |Links a User to an Event and has a unique ID|UserProfile|
 |Stores participant status to the event|Event|
 |Tracks the notifications tied to this event-user link|NotificationsDB|
-||EventDB|
 
 ### QRScanner
 | Responsibility| Collab|
