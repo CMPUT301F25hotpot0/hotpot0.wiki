@@ -118,7 +118,7 @@
 | Responsibility| Collab|
 |------------|----------|
 |Shows the profile details of the user|UserProfile|
-|Shows current preferences of the user and ability to change preferences|ProfileEditActivity|
+|Shows current preferences of the user and ability to change preferences|ProfileEditHandler|
 
 ### QRActivity
 | Responsibility| Collab|
@@ -237,7 +237,7 @@
 |Adds new device if a user successfully signs up| ManageProfileHandler |
 |Deletes device if account is deleted| HomeActivity|
 
-### ProfileEditActivity
+### ProfileEditHandler
 | Responsibility| Collab|
 |------------|----------|
 |Modifies user details if modified| ProfileDB|
