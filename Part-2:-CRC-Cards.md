@@ -36,12 +36,13 @@
 ### QRScanner
 | Responsibility| Collab|
 |------------|----------|
-|Scans the QR code and redirects to event page|QRDB|
+|Scans the QR code and redirects to event page|QREventLinker|
+|||
 
 ### QRGenerator
 | Responsibility| Collab|
 |------------|----------|
-|Generates a QR code||
+|Generates a QR code| QREventLinker|
 
 ### AdminProfile
 | Responsibility| Collab|
@@ -54,7 +55,6 @@
 |------------|----------|
 |Collection of all user profiles|UserProfile|
 |Collection of admin profiles|AdminProfile|
-
 
 ### PicturesDB
 | Responsibility| Collab|
@@ -81,8 +81,8 @@
 ### SignupActivity
 | Responsibility| Collab|
 |------------|----------|
-|Displays the signup form||
-|Takes in user information||
+|Displays the signup form| SignUpValidator |
+|Takes in user information| AdminLoginActivity |
 |Sends data for profile validation and creation||
 |Has a button that takes you to admin login page||
 
@@ -209,8 +209,33 @@
 |Has a button where admin can remove uploaded poster||
 |Enables admin to delete the event||
 
+# Controllers
 
+### LoginVerifier
+| Responsibility| Collab|
+|------------|----------|
+|Verifies if the (admin) user has entered the correct credentials |ProfileDB|
+|Show the AdminHomeActivity if successfully logged in |AdminHomeActivity|
 
+### SignUpValidator
+| Responsibility| Collab|
+|------------|----------|
+|Verifies if the entered details are of the correct format| ManageProfileHandler |
+|Adds user details to ProfileDB if successfully signed up | DeviceAuthenticator |
 
+### DeviceAuthenticator
+| Responsibility| Collab|
+|------------|----------|
+|Logs user in if current device is registered |ProfileDB|
+|Adds new device if a user successfully signs up| ManageProfileHandler |
+|Deletes device if account is deleted| HomeActivity|
 
+### ProfileEditActivity
+| Responsibility| Collab|
+|------------|----------|
+|Modifies user details if modified| ProfileDB|
 
+### QREventLinker
+| Responsibility| Collab|
+|------------|----------|
+|Links a QR code to an Event| QRDB|
