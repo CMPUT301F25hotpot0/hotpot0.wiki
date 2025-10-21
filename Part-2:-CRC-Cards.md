@@ -1,5 +1,15 @@
 # Models
-| Class |Name|
-|------------|----------|
 | Responsibility| Collab|
-|abc||
+|------------|----------|
+|||
+|||
+|||
+|||
+|||
+
+
+UserProfile
+| Responsibility| Collab|
+|------------|----------|
+|Stores username and profile details|EventUserLink|
+|Has a collection of events the user is affiliated with||
