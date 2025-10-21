@@ -159,6 +159,7 @@
 |After sampling, allows organizer to remove someone from sampled list||
 |After sampling, allows organizer to fill spots if anyone declines lottery||
 |Has a button that takes you to the geolocation page||
+|Has a button that shows QR code that organizer can share||
 
 ### EntrantListActivity
 | Responsibility| Collab|
