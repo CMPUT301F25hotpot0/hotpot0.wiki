@@ -2,5 +2,4 @@
 | Class |Name|
 |------------|----------|
 | Responsibility| Collab|
-|---------------|-------|
 |abc||
