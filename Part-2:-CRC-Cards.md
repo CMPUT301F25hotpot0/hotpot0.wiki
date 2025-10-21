@@ -84,6 +84,7 @@
 |Displays the signup form||
 |Takes in user information||
 |Sends data for profile validation and creation||
+|Has a button that takes you to admin login page||
 
 ### EventBlobActivity
 | Responsibility| Collab|
@@ -172,10 +173,42 @@
 ||ProfileDB|
 ||UserProfile|
 
+### AdminLoginActivity
+| Responsibility| Collab|
+|------------|----------|
+|Login screen for admin||
+|Takes in username and password||
+
 ### AdminHomeActivity
 | Responsibility| Collab|
 |------------|----------|
 |Shows statistics of app users and events|ProfileDB|
 ||EventDB|
+
+### ManageProfileActivity
+| Responsibility| Collab|
+|------------|----------|
+|Screen where admin can view a profile and delete it|UserProfile|
+
+### ManageOrganizerActivity
+| Responsibility| Collab|
+|------------|----------|
+|Screen where admin can view the profile of an organizer and delete it|UserProfile|
+
+### ManagePictureActivity
+| Responsibility| Collab|
+|------------|----------|
+|Screen where admin can browse through uploaded posters and remove them|PicturesDB|
+
+### AdminEventActivity
+| Responsibility| Collab|
+|------------|----------|
+|Shows event screen from POV of Admin|Event|
+|Has a button where admin can remove uploaded poster||
+|Enables admin to delete the event||
+
+
+
+
 
 
