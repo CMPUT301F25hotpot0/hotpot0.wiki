@@ -76,3 +76,66 @@
 |------------|----------|
 |Stores all notifications text and the event it is linked to|EventUserLink|
 
+# Views
+
+### SignupActivity
+| Responsibility| Collab|
+|------------|----------|
+|Displays the signup form||
+|Takes in user information||
+|Sends data for profile validation and creation||
+
+### EventBlobActivity
+| Responsibility| Collab|
+|------------|----------|
+|Minimal view of the event|EventUserLink|
+|Shows user status with the event||
+
+### HomeActivity
+| Responsibility| Collab|
+|------------|----------|
+|Shows confirmed, pending, past events|EventBlobActivity|
+|Shows events that needs user attention|EventDB|
+||UserProfile|
+
+### SearchActivity
+| Responsibility| Collab|
+|------------|----------|
+|Enables user to browse through events|EventBlobActivity|
+|Contains button to scan QR code|EventDB|
+|Has filtering and sorting event functionalities|UserProfile|
+
+### NotificationsActivity
+| Responsibility| Collab|
+|------------|----------|
+|Shows all notifications received by user|UserProfile|
+|Provides easy access by clicking on notification to the event page||
+
+### ProfileActivity
+| Responsibility| Collab|
+|------------|----------|
+|Shows the profile details of the user|UserProfile|
+|Shows current preferences of the user and ability to change preferences||
+
+### QRActivity
+| Responsibility| Collab|
+|------------|----------|
+|View of the QR Scanner that will scan the QR code||
+
+### EventInitialActivity
+| Responsibility| Collab|
+|------------|----------|
+|Shows the event page when user is not in the waitlist|Event|
+|Enables user to join an event||
+
+### EventWaitListActivity
+| Responsibility| Collab|
+|------------|----------|
+|Shows event page when user in waitlist|Event|
+|Enables user to leave an event|EventUserLink|
+
+### EventSampledActivity
+| Responsibility| Collab|
+|------------|----------|
+|Event view when user won the lottery|Event|
+|Enables user to accept/decline if they've won the event lottery|EventUserLink|
