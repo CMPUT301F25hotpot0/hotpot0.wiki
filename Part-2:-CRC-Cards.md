@@ -150,7 +150,8 @@
 |------------|----------|
 |Takes in details of the event from organizer|Event|
 |Organizer can preview the event and create it|EventInitialActivity|
-||CreateEventHandler|
+|Organizer can add a poster for the event|CreateEventHandler|
+||EditPosterHandler|
 
 ### OrganizerEventActivity
 | Responsibility| Collab|
@@ -181,8 +182,9 @@
 ### AdminLoginActivity
 | Responsibility| Collab|
 |------------|----------|
-|Login screen for admin||
-|Takes in username and password||
+|Login screen for admin|LoginVerifier|
+|Takes in username and password|AdminHomeActivity|
+|Goes to admin home page if successfully logged in||
 
 ### AdminHomeActivity
 | Responsibility| Collab|
@@ -194,11 +196,13 @@
 | Responsibility| Collab|
 |------------|----------|
 |Screen where admin can view a profile and delete it|UserProfile|
+||ManageProfileHandler |
 
 ### ManageOrganizerActivity
 | Responsibility| Collab|
 |------------|----------|
 |Screen where admin can view the profile of an organizer and delete it|UserProfile|
+||ManageOrganizerHandler|
 
 ### ManagePictureActivity
 | Responsibility| Collab|
@@ -264,3 +268,28 @@
 |------------|----------|
 | Handles the creation of events| EventDB|
 
+### EditPosterHandler
+| Responsibility| Collab|
+|------------|----------|
+|Adds a new poster for an event | PicturesDB|
+|Modifies current poster of an event if changed||
+|Deletes old poster if a new poster is set||
+
+### ManageProfileHandler 
+| Responsibility| Collab|
+|------------|----------|
+|Adds a new UserProfile if successfully signed up| ProfileDB|
+|Deletes a UserProfile if account is deleted| EventDB|
+|Deletes all events associated with that user||
+
+### ManageOrganizerHandler
+| Responsibility| Collab|
+|------------|----------|
+|Deletes organizers UserProfile if account is deleted| ProfileDB|
+|Deletes all events associated with that organizer| EventDB|
+
+### ManageEventHandler
+| Responsibility| Collab|
+|------------|----------|
+|Deletes all EventUserLink associated with that Event |EventDB|
+||ProfileDB|
