@@ -259,7 +259,8 @@
 ### EventActivityController
 | Responsibility| Collab|
 |------------|----------|
-|Checks status and decides which view is shown|EventInitialActivity|
+|Checks status and decides which view is shown|UserProfile|
+||EventInitialActivity|
 ||EventWaitListActivity|
 ||EventSampledActivity|
 
