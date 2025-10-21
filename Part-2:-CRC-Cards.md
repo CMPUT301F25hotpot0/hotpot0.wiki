@@ -238,11 +238,20 @@
 | Responsibility| Collab|
 |------------|----------|
 |Links a QR code to an Event| QRDB|
+|Adds a new QR code when generated||
 
 ### EventActionHandler
 | Responsibility| Collab|
 |------------|----------|
 |Create EventUserLink and update Event userCollection and UserProfile eventCollection when join (waitlist) button is clicked| UserProfile |
-|| Event|
-|||
-|||
+|Delete EventUserLink from Event userCollection and UserProfile eventCollection when leave (waitlist) button is clicked| Event|
+|Change status according to button pressed (accept/decline) in Event userCollection and UserProfile eventCollection||
+|Change status to cancelled in Event userCollection and UserProfile eventCollection if organizer cancels user||
+
+### EventActivityController
+| Responsibility| Collab|
+|------------|----------|
+|Checks status and decides which view is shown|EventInitialActivity|
+||EventWaitListActivity|
+||EventSampledActivity|
+
