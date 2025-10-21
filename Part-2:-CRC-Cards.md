@@ -287,7 +287,6 @@
 |------------|----------|
 |Deletes a UserProfile if account is deleted| ProfileDB|
 |Deletes all events associated with that user| EventDB|
-|||
 
 ### ManageOrganizerHandler
 | Responsibility| Collaborator|
