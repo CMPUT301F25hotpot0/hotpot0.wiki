@@ -1,5 +1,5 @@
 # Models
-| Class Name ||
+| Class |Name|
 |------------|----------|
 | Responsibility| Collab|
 |---------------|-------|
